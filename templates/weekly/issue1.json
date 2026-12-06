@@ -1,0 +1,85 @@
+{
+  "issue": 1,
+  "range": "29 Nov – 6 Dec 2026",
+  "out": "issue1",
+  "slides_order": [
+    "cover",
+    "network",
+    "built",
+    "watch",
+    "join"
+  ],
+  "headline": "Your week<br>on <span class='teal'>BTX</span>.",
+  "subline": "Network numbers, what got built, and what happened elsewhere in crypto.",
+  "teaser": [
+    [
+      "184",
+      "commits to the code",
+      "teal"
+    ],
+    [
+      "936",
+      "blocks mined in 24 h",
+      ""
+    ],
+    [
+      "2",
+      "stories from the quantum front",
+      "or"
+    ]
+  ],
+  "stats": [
+    [
+      "298,972",
+      "Block height",
+      "as of 6 Dec, 16:19 UTC"
+    ],
+    [
+      "92<small> s</small>",
+      "Avg block time",
+      "target 90 s · 24 h average"
+    ],
+    [
+      "5.97<small> M</small>",
+      "BTX issued",
+      "of 21 million max"
+    ],
+    [
+      "~Aug<small> 2027</small>",
+      "Next halving",
+      "in 226,028 blocks"
+    ]
+  ],
+  "supply_pct": 28.4,
+  "built_title": "184 commits.<br>Three highlights.",
+  "built": [
+    [
+      "FIX",
+      "Consensus fix for full sync from genesis",
+      "The unshield velocity cap now applies only to blocks with a shielded bundle. Not in a release yet."
+    ],
+    [
+      "SWAPNET",
+      "Atomic swaps keep growing",
+      "57 commits: peer directory, public offers, offline refunds for BTC, Litecoin and EVM legs."
+    ],
+    [
+      "TESTS",
+      "Nightly community tests: no new failures",
+      "Three branches tested every night. SwapNet tests now included."
+    ]
+  ],
+  "watch": [
+    [
+      "2 DEC",
+      "NSA urges an immediate move to post-quantum cryptography. Amazon, Apple, Google, Microsoft and OpenAI back the call.",
+      "NSA, 2 Dec 2026"
+    ],
+    [
+      "3 DEC",
+      "Cloudflare pulls its full post-quantum deadline forward from 2029 to 2027.",
+      "Cloudflare, 3 Dec 2026"
+    ]
+  ],
+  "why": "BTX has signed with NIST post-quantum signatures since its first block. No migration needed."
+}
