@@ -1,0 +1,62 @@
+{
+  "mon-post-quantum": {
+    "series": "BTX 101 #1 · Mon 7 Dec",
+    "slides": [
+      {"type": "cover", "tag": "BTX 101 · #1", "title": "What does <span class='teal'>post-quantum</span> actually mean?", "lede": "And how BTX does it, explained in four slides."},
+      {"type": "text", "kick": "The problem", "h": "Today's crypto keys rely on math a quantum computer could solve.", "paras": ["Bitcoin and Ethereum sign transactions with elliptic curves (ECDSA, Schnorr).", "<b>Shor's algorithm</b>, run on a large enough quantum computer, could work out a private key from its public key.", "No such machine exists yet. But public keys on a blockchain stay visible for years."]},
+      {"type": "text", "kick": "The fix", "h": "New math, standardized by NIST.", "paras": ["<b>ML-DSA</b> (FIPS 204) is built on lattice problems.", "<b>SLH-DSA</b> (FIPS 205) relies only on hash functions.", "No efficient quantum attack against either is known. That is why governments and tech firms are moving to them now."]},
+      {"type": "compare", "kick": "How BTX does it", "h": "Bitcoin today vs BTX", "a": {"k": "BITCOIN TODAY", "items": ["ECDSA / Schnorr signatures", "Some outputs reveal the public key", "Needs a network-wide migration"]}, "b": {"k": "BTX", "items": ["ML-DSA-44 signatures", "SLH-DSA as hash-based backup", "P2MR outputs: only a 32-byte Merkle root on-chain", "Post-quantum from the first block"]}, "note": "The trade-off: an ML-DSA-44 signature is 2,420 bytes; a Bitcoin Schnorr signature is 64 bytes."},
+      {"type": "join", "kick": "Learn more", "h": "Questions about post-quantum?"}
+    ]
+  },
+  "tue-mining": {
+    "series": "BTX 101 #2 · Tue 8 Dec",
+    "slides": [
+      {"type": "cover", "tag": "BTX 101 · #2", "title": "How do you <span class='teal'>mine</span> BTX?", "lede": "What you need and how to start."},
+      {"type": "text", "kick": "Proof of work, rethought", "h": "MatMul instead of SHA-256.", "paras": ["Miners solve matrix multiplications over a finite field, the kind of math graphics cards are built for.", "A new block about every <b>90 seconds</b>, currently <b>20 BTX</b> per block.", "No ASICs needed: BTX is mined on GPUs."]},
+      {"type": "steps", "kick": "Getting started", "h": "Three steps.", "steps": [["Get a supported GPU", "NVIDIA (CUDA) or Apple Silicon (Metal). CPU mining stopped working at block 185,000."], ["Pick your software", "Miners such as easyBTX-Miner or the open-source matador are listed on btx-community.com."], ["Join a pool or go solo", "Pools listed on btx-community.com: ninjaraider and BTX Pool. Solo mining needs your own full node."]], "note": "Payouts go to a post-quantum address starting with btx1z…"},
+      {"type": "text", "kick": "Good to know", "h": "Before you start.", "paras": ["What you earn depends on your hardware, your power cost and the network difficulty.", "Right now two pools produce almost all blocks. <b>More independent miners make the network stronger.</b>", "Live numbers: network.btx-monitoring.com"]},
+      {"type": "join", "kick": "Learn more", "h": "Questions about mining?"}
+    ]
+  },
+  "wed-swapnet": {
+    "series": "BTX 101 #3 · Wed 9 Dec",
+    "slides": [
+      {"type": "cover", "tag": "BTX 101 · #3", "title": "What will <span class='teal'>SwapNet</span> do?", "lede": "Swapping BTX for BTC, LTC or ETH without a middleman. Here is the idea."},
+      {"type": "text", "kick": "The idea", "h": "Swaps built into the node.", "paras": ["SwapNet finds trading partners through the node's own peers.", "Every swap is directly between two people. No exchange holds anyone's coins.", "It does not change BTX consensus."]},
+      {"type": "steps", "kick": "How an atomic swap works", "h": "Both sides, or neither.", "steps": [["Agree", "Two people agree on a trade, for example BTX for BTC."], ["Lock", "Each side locks its coins in a hash time-locked contract (HTLC) on its own chain."], ["Claim or refund", "Revealing one secret lets both sides claim. If the swap doesn't finish, each side gets a refund after a timeout."]]},
+      {"type": "status", "kick": "Where it stands", "h": "Still in testing.", "paras": ["Planned pairs: BTX/BTC, BTX/LTC and BTX/ETH."], "status": ["NOT FOR REAL FUNDS YET", "The code ships with recent nodes for broader testing. It has not been independently audited. Community members run test swaps."]},
+      {"type": "join", "kick": "Get involved", "h": "Want to help test it?"}
+    ]
+  },
+  "thu-ai-models": {
+    "series": "BTX 101 #4 · Thu 10 Dec",
+    "slides": [
+      {"type": "cover", "tag": "BTX 101 · #4", "title": "AI models through <span class='teal'>BTX</span>? Does that work?", "lede": "Meet the Native Model Network, and where it stands today."},
+      {"type": "text", "kick": "The idea", "h": "Your node already has compute.", "paras": ["BTX includes the <b>Native Model Network</b>. Nodes find each other and share verified, free AI models.", "Once a node has a model, it runs it <b>locally</b>. BTX is not a remote AI service you rent."]},
+      {"type": "text", "kick": "Two markets", "h": "Paying for models that are not public yet.", "paras": ["<b>Release campaigns</b> raise BTX to open an existing private model to everyone.", "<b>Bounties</b> fund a capability nobody has built yet.", "Getting free public models does not require buying BTX."]},
+      {"type": "status", "kick": "Where it stands", "h": "Early stage.", "paras": ["Planned next: send a prompt to a model on another machine, train on one machine and check the result on a second, settle accepted work in BTX."], "status": ["STILL IN DEVELOPMENT", "The code is in the node but not release-qualified. Tests across separate machines, a second GPU, Windows and macOS are still open."]},
+      {"type": "join", "kick": "Learn more", "h": "Curious about AI on BTX?"}
+    ]
+  },
+  "fri-numbers": {
+    "series": "BTX 101 #5 · Fri 11 Dec",
+    "slides": [
+      {"type": "cover", "tag": "BTX 101 · #5", "title": "The rules behind <span class='teal'>every BTX</span>.", "lede": "Supply, block time and halvings: three numbers worth knowing."},
+      {"type": "text", "kick": "Supply", "h": "Never more than 21 million.", "big": "21,000,000", "paras": ["The same cap as Bitcoin. New BTX only come from mining."], "note": "28.4% mined as of 6 Dec 2026 (network.btx-monitoring.com)"},
+      {"type": "text", "kick": "Block time", "h": "A block about every 90 seconds.", "big": "90 s", "paras": ["Bitcoin aims for 10 minutes. BTX adjusts its difficulty after every block (ASERT) to stay on target."]},
+      {"type": "text", "kick": "Halving", "h": "Rewards halve every 525,000 blocks.", "big": "20 → 10", "paras": ["Each block pays 20 BTX today. From block 525,000, expected around August 2027, it pays 10.", "At 90 seconds per block, 525,000 blocks take about 18 months."]},
+      {"type": "join", "kick": "Watch it live", "h": "Track it on our network monitor."}
+    ]
+  },
+  "sat-node": {
+    "series": "BTX 101 #6 · Sat 12 Dec",
+    "slides": [
+      {"type": "cover", "tag": "BTX 101 · #6", "title": "Why run your own <span class='teal'>BTX node</span>?", "lede": "Don't trust. Verify, and make the network stronger."},
+      {"type": "text", "kick": "Why", "h": "Your node checks every rule itself.", "paras": ["A full node verifies every block and every transaction against the consensus rules, without trusting anyone.", "About <b>30 nodes</b> are reachable on the network today. Each new one makes BTX more resilient."], "note": "Reachable nodes as of 6 Dec 2026 (easyBTX census via network.btx-monitoring.com)"},
+      {"type": "steps", "kick": "How to start", "h": "Up and running.", "steps": [["Download", "Linux releases on GitHub (btxchain/btx). Windows via easyBTX, macOS by building from source."], ["Start from a snapshot", "Community data snapshots save days of syncing. Links on btx-community.com."], ["Open port 19335", "Let other nodes connect to yours, so you help the network, not just yourself."]]},
+      {"type": "text", "kick": "Good to know", "h": "Keep it safe.", "paras": ["If your node holds funds or mines, the developers recommend running it with <b style='white-space:nowrap'>-modelnet=0</b>.", "Read the release notes before every upgrade."]},
+      {"type": "join", "kick": "Get involved", "h": "Need help setting it up?"}
+    ]
+  }
+}
