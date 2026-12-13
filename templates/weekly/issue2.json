@@ -1,0 +1,32 @@
+{
+  "issue": 2,
+  "range": "6 – 13 Dec 2026",
+  "out": "issue2",
+  "slides_order": ["cover", "network", "built", "watch", "join"],
+  "headline": "Your week<br>on <span class='teal'>BTX</span>.",
+  "subline": "Network numbers, what got built, and what happened elsewhere in crypto.",
+  "teaser": [
+    ["6,757", "blocks mined this week", "teal"],
+    ["2,444", "unit tests passing nightly", ""],
+    ["3", "stories from the quantum front", "or"]
+  ],
+  "stats": [
+    ["305,729", "Block height", "as of 13 Dec, 16:50 UTC"],
+    ["94<small> s</small>", "Avg block time", "target 90 s · 24 h average"],
+    ["6.11<small> M</small>", "BTX issued", "of 21 million max"],
+    ["~Aug<small> 2027</small>", "Next halving", "in 219,271 blocks"]
+  ],
+  "supply_pct": 29.1,
+  "built_title": "Three highlights<br>from development.",
+  "built": [
+    ["SYNC", "Full sync from genesis gets past block 126,979", "A community test with release-0.34.18 synced on to block 184,999. Block hashes match the built-in checkpoints. Not in a release yet."],
+    ["TESTS", "Nightly community tests on three branches", "release-0.34.18: all 2,444 unit tests and 243 of 250 functional tests pass. Fixes for flaky tests are in review."],
+    ["SWAPNET", "Atomic swaps: still in testing", "Peer directory messages are now covered by the test framework. Nodes holding funds should keep <span style=\"white-space:nowrap\">-swapnet=0</span>."]
+  ],
+  "watch": [
+    ["8 DEC", "Canton Network will switch on ML-DSA signatures on its MainNet on 19 Dec.", "Canton Foundation, 8 Dec 2026"],
+    ["9 DEC", "80+ crypto companies, among them Coinbase, Kraken and PayPal, commit to publishing post-quantum roadmaps.", "Blockchain Association, 9 Dec 2026"],
+    ["10 DEC", "Ethereum core developers drop non-critical changes to fast-track post-quantum consensus.", "Ethereum core devs call, 10 Dec 2026"]
+  ],
+  "why": "BTX has signed with ML-DSA since its first block. No migration needed."
+}
