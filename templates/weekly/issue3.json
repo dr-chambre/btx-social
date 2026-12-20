@@ -1,0 +1,46 @@
+{
+  "issue": 3,
+  "range": "13 – 20 Dec 2026",
+  "out": "issue3",
+  "festive": true,
+  "badge": "4TH ADVENT",
+  "slides_order": ["cover", "network", "built", "tests", "watch", "xmas", "join"],
+  "headline": "Your Advent<br>week on <span class='teal'>BTX</span>.",
+  "subline": "Network numbers, what got built, what the tests say, and a Christmas wish.",
+  "teaser": [
+    ["6,688", "blocks mined this week", "teal"],
+    ["2,445", "unit tests passing on v0.34.18", ""],
+    ["3", "stories from the quantum front", "or"]
+  ],
+  "stats": [
+    ["312,417", "Block height", "as of 20 Dec, 14:49 UTC"],
+    ["89<small> s</small>", "Avg block time", "target 90 s · since last weekly"],
+    ["6.24<small> M</small>", "BTX issued", "of 21 million max"],
+    ["~Jul<small> 2027</small>", "Next halving", "in 212,583 blocks"]
+  ],
+  "supply_pct": 29.7,
+  "built_title": "A release, a full sync,<br>and what comes next.",
+  "built": [
+    ["RELEASE", "v0.34.18 is the official release", "Re-released on 15 Dec with a fix for macOS. First Apple Silicon build (macOS 27+, not notarized yet), plus Linux CPU and CUDA 13."],
+    ["SYNC", "Full sync from block 0 now reaches the tip", "A community test synced the whole chain up to block 309,733 with the official v0.34.18. Block hashes match the community archive nodes."],
+    ["NEXT", "v0.34.19 is in review", "Opened on 18 Dec, with fixes for issues reported by the community. Downloads stay on v0.34.18, consensus is unchanged."]
+  ],
+  "tests_title": "What the nightly<br>tests say.",
+  "tests": [
+    {"name": "v0.34.18 · CURRENT RELEASE", "note": "NIGHT OF 20 DEC", "rows": [["Unit", 2445, 2445, ""], ["Functional", 244, 250, ""]],
+     "d": "Every unit test passes. 2 functional tests failed, 4 were skipped. One failure is known since 11 Dec, one is new and being looked at."},
+    {"name": "v0.34.19 · NEXT VERSION", "note": "FIRST NIGHTS", "rows": [["Unit", 2444, 2445, ""], ["Functional", 246, 254, ""]],
+     "d": "In nightly tests since 19 Dec. 5 known failures are tracked and reported to the developers."}
+  ],
+  "tests_foot": "Community CI runs every night on four branches. Results are public at network.btx-monitoring.com.",
+  "watch": [
+    ["14 DEC", "Solana developers target 31 March 2027 for post-quantum asset security on mainnet.", "Solana Foundation, 14 Dec 2026"],
+    ["18 DEC", "Microsoft brings its post-quantum target for critical products forward from 2029 to the end of 2027.", "CyberScoop, 18 Dec 2026"],
+    ["19 DEC", "Canton Network switches on ML-DSA-65 post-quantum signatures on its MainNet, opt-in for now.", "The Block, 19 Dec 2026"]
+  ],
+  "why": "BTX has signed with ML-DSA since its first block. No migration needed.",
+  "xmas_kick": "Season's greetings",
+  "xmas_title": "Merry<br><span class='teal'>Christmas.</span>",
+  "xmas_msg": "To everyone following BTX: <b>supporters, miners, developers</b>, and to everyone else as well. We wish you a wonderful Christmas season. May a little more <b>peace</b> come into the world, and may we all start <b>talking with each other</b> again.",
+  "xmas_sig": "— the BTX community"
+}

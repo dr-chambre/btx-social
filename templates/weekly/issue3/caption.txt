@@ -1,0 +1,24 @@
+Your Advent week on BTX 🎄 BTX Weekly #3 (13–20 Dec)
+
+⛓️ Network: block 312,417, 6,688 blocks this week at an average of 89 s (target 90 s). 6.24 million BTX issued, 29.7% of the 21 million max. Next halving in 212,583 blocks, around July 2027.
+
+🛠️ Built this week:
+🔹 v0.34.18 is the official release: re-released on 15 Dec with a macOS fix. First Apple Silicon build (macOS 27+, not notarized yet), plus Linux CPU and CUDA 13.
+🔹 Full sync from block 0 now reaches the tip: a community test synced the whole chain with the official v0.34.18, and block hashes match the community archive nodes.
+🔹 v0.34.19 is in review, with fixes for issues reported by the community. Downloads stay on v0.34.18.
+
+✅ Tests (night of 20 Dec): v0.34.18 passes all 2,445 unit tests and 244 of 250 functional tests. v0.34.19 has been in nightly tests since 19 Dec. Results: network.btx-monitoring.com
+
+🔐 Quantum watch:
+• 14 Dec: Solana developers target 31 March 2027 for post-quantum asset security (solana.com/news/post-quantum-update-december-14)
+• 18 Dec: Microsoft moves its post-quantum target for critical products from 2029 to end of 2027 (CyberScoop)
+• 19 Dec: Canton Network switches on ML-DSA-65 signatures on MainNet, opt-in for now (The Block)
+BTX has signed with ML-DSA since its first block.
+
+🕯️ Merry Christmas! To all supporters, miners, developers and everyone else: we wish you a wonderful Christmas season. May a little more peace come into the world, and may we all start talking with each other again.
+
+Questions? Telegram (link in bio) · btx-community.com
+
+Not financial advice. Crypto assets carry high risks.
+
+#BTX #BTXWeekly #PostQuantum #Bitcoin #GPUMining #MerryChristmas #Crypto

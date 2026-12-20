@@ -56,14 +56,54 @@ h2 {{ font-family:'Inter Display','Inter'; font-weight:800; font-size:68px; line
 .disc {{ font-size:24px; color:#6f7c92; margin-top:34px; margin-bottom:40px; }}
 """
 
+SNOWCSS = """
+.snow { position:absolute; inset:0; pointer-events:none; }
+.snow svg { position:absolute; }
+.lights { position:absolute; left:0; right:0; top:0; height:70px; }
+.res { margin-top:44px; display:flex; flex-direction:column; gap:22px; }
+.r { padding:30px 34px; border-radius:22px; background:#0d1626; border:1px solid #1c2a40; }
+.r .top { display:flex; justify-content:space-between; align-items:baseline; }
+.r .name { font-family:'JBM'; font-weight:700; font-size:26px; letter-spacing:.06em; color:#2ee6d2; }
+.r .name.dim { color:#8b97ab; }
+.r .note { font-family:'JBM'; font-size:20px; color:#8b97ab; letter-spacing:.04em; }
+.r .row { display:flex; align-items:center; gap:22px; margin-top:18px; }
+.r .lab { font-size:26px; color:#97a3b6; width:170px; flex:none; }
+.r .trk { flex:1; height:22px; border-radius:11px; background:#16233a; overflow:hidden; }
+.r .fl { height:100%; background:linear-gradient(90deg,#2ee6d2,#7cf5e8); }
+.r .num { font-family:'Inter Display'; font-weight:800; font-size:36px; width:250px; text-align:right; flex:none; }
+.r .num small { font-size:24px; color:#8b97ab; font-weight:700; }
+.r .d { font-size:25px; color:#97a3b6; margin-top:16px; line-height:1.38; }
+.xm h1 { font-size:104px; }
+.xm .msg { font-size:40px; line-height:1.42; color:#dfe7f1; margin-top:40px; }
+.xm .msg b { color:#fff; }
+.xm .sig { font-family:'JBM'; font-size:28px; color:#2ee6d2; margin-top:44px; letter-spacing:.06em; }
+.candles { display:flex; gap:26px; align-items:flex-end; margin-top:auto; margin-bottom:36px; }
+.cd { position:relative; width:46px; border-radius:8px 8px 4px 4px; background:linear-gradient(180deg,#e9eef5,#b9c4d3); }
+.cd:before { content:''; position:absolute; left:50%; top:-40px; width:22px; height:34px; margin-left:-11px; border-radius:50% 50% 50% 50% / 60% 60% 40% 40%; background:radial-gradient(circle at 50% 70%,#fff6c8,#ffc94a 45%,#f5a623 70%,transparent 72%); filter:drop-shadow(0 0 14px rgba(255,190,80,.9)); }
+.cd:after { content:''; position:absolute; left:50%; top:-8px; width:3px; height:10px; margin-left:-1.5px; background:#333; }
+.adv { font-family:'JBM'; font-weight:700; font-size:24px; letter-spacing:.14em; color:#f5c66a; margin-left:18px; padding-bottom:6px; }
+"""
+
+def flake(x, y, size, op, col="#cfefff"):
+    arms = "".join(f"<g transform='rotate({a} 50 50)'><line x1='50' y1='50' x2='50' y2='8'/><line x1='50' y1='22' x2='40' y2='13'/><line x1='50' y1='22' x2='60' y2='13'/><line x1='50' y1='34' x2='42' y2='27'/><line x1='50' y1='34' x2='58' y2='27'/></g>" for a in range(0, 360, 60))
+    return f"<svg viewBox='0 0 100 100' width='{size}' height='{size}' style='left:{x}px;top:{y}px;opacity:{op}'><g stroke='{col}' stroke-width='4' stroke-linecap='round' fill='none'>{arms}</g></svg>"
+
+def snow():
+    if not D.get("festive"): return ""
+    pts = [(905,70,120,.22),(820,215,46,.18),(990,300,60,.14),(700,40,34,.16),(1000,770,40,.10),(60,1180,54,.08),(1000,980,70,.08),(770,120,26,.2)]
+    bulbs = "".join(f"<circle cx='{40+i*80}' cy='{26+ (10 if i%2 else 0)}' r='7' fill='{c}' style='filter:drop-shadow(0 0 8px {c})'/>" for i, c in enumerate(["#2ee6d2","#f5a623","#ff5d6c","#2ee6d2","#f5c66a","#ff5d6c","#2ee6d2","#f5a623","#ff5d6c","#2ee6d2","#f5c66a","#ff5d6c","#2ee6d2","#f5a623"]))
+    wire = "<path d='M0 20 Q40 40 80 26 T160 26 T240 26 T320 26 T400 26 T480 26 T560 26 T640 26 T720 26 T800 26 T880 26 T960 26 T1040 26 T1120 26' stroke='#2a3a52' stroke-width='2' fill='none'/>"
+    return "<div class='snow'>" + "".join(flake(*p) for p in pts) + f"<svg class='lights' viewBox='0 0 1080 70' width='1080' height='70' style='left:0;top:0'>{wire}{bulbs}</svg></div>"
+
 def page(inner, n):
-    return f"""<!DOCTYPE html><html><head><meta charset='utf-8'><style>{CSS}</style></head><body>
-<div class='grid'></div><div class='glow'></div><div class='wrap'>{inner}
+    return f"""<!DOCTYPE html><html><head><meta charset='utf-8'><style>{CSS}{SNOWCSS}</style></head><body>
+<div class='grid'></div><div class='glow'></div>{snow()}<div class='wrap'>{inner}
 <div class='foot'><span>@btx.community · {D['range']}</span><span>{n}/{N}</span></div></div></body></html>"""
 
 def cover():
     t = "".join(f"<div class='t'><div class='v {c}'>{v}</div><div class='l'>{l}</div></div>" for v, l, c in D["teaser"])
-    return f"""<div><span class='issue'>BTX WEEKLY #{D['issue']}</span></div>
+    badge = f"<span class='issue' style='border-color:#f5c66a;color:#f5c66a;margin-left:14px'>{D['badge']}</span>" if D.get("badge") else ""
+    return f"""<div><span class='issue'>BTX WEEKLY #{D['issue']}</span>{badge}</div>
 <h1>{D['headline']}</h1><p class='sub'>{D['subline']}</p>
 <div class='teaser'>{t}</div><div class='mono' style='font-size:28px;color:#2ee6d2;margin-bottom:34px;letter-spacing:.1em'>SWIPE →</div>"""
 
@@ -81,7 +121,8 @@ def built():
 
 def watch():
     it = "".join(f"<div class='it'><div class='tag or'>{t}</div><div><div class='h'>{h}</div><div class='src'>Source: {s}</div></div></div>" for t, h, s in D["watch"])
-    return f"""<div class='kick or'>Crypto &amp; quantum watch</div><h2>Meanwhile, elsewhere.</h2><div class='items'>{it}</div>
+    tight = "<style>.items{margin-top:36px;gap:18px}.it{padding:28px 34px}.why{margin-bottom:28px}</style>" if D.get("festive") else ""
+    return f"""{tight}<div class='kick or'>Crypto &amp; quantum watch</div><h2>Meanwhile, elsewhere.</h2><div class='items'>{it}</div>
 <div class='why'><div class='kick'>Why it matters for BTX</div><p>{D['why']}</p></div>"""
 
 def join():
@@ -90,7 +131,24 @@ def join():
 <div class='btn s2'>btx-community.com <span>ALL INFO</span></div></div>
 <p class='disc'>Not financial advice. Crypto assets carry high risks.</p>"""
 
-SL = {"cover": cover, "network": network, "built": built, "watch": watch, "join": join}
+def tests():
+    rows = ""
+    for r in D["tests"]:
+        bars = ""
+        for lab, ok, tot, extra in r["rows"]:
+            bars += f"<div class='row'><div class='lab'>{lab}</div><div class='trk'><div class='fl' style='width:{100*ok/tot:.2f}%'></div></div><div class='num'>{ok:,}<small> / {tot:,}</small></div></div>"
+        d = f"<div class='d'>{r['d']}</div>" if r.get("d") else ""
+        rows += f"<div class='r'><div class='top'><span class='name {r.get('cls','')}'>{r['name']}</span><span class='note'>{r['note']}</span></div>{bars}{d}</div>"
+    return f"""<div class='kick'>Quality check</div><h2>{D['tests_title']}</h2><div class='res'>{rows}</div>
+<p class='disc' style='margin-top:30px;margin-bottom:30px;font-size:23px;line-height:1.4'>{D['tests_foot']}</p>"""
+
+def xmas():
+    c = "".join(f"<div class='cd' style='height:{h}px'></div>" for h in (120, 150, 135, 165))
+    return f"""<div class='xm'><div class='kick' style='color:#f5c66a'>{D['xmas_kick']}</div><h1>{D['xmas_title']}</h1>
+<p class='msg'>{D['xmas_msg']}</p><p class='sig'>{D['xmas_sig']}</p></div>
+<div class='candles'>{c}<span class='adv'>4TH ADVENT</span></div>"""
+
+SL = {"tests": tests, "xmas": xmas, "cover": cover, "network": network, "built": built, "watch": watch, "join": join}
 
 async def main():
     out = HERE / D["out"]; out.mkdir(exist_ok=True)
