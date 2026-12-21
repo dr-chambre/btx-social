@@ -1,0 +1,489 @@
+{
+ "12-lines": {
+  "line": "S",
+  "all_lines": true,
+  "series": "BTX 101 · #12",
+  "date": "btx-community.com",
+  "stops": [
+   "Start",
+   "Network map",
+   "Line S",
+   "M · N · B",
+   "Terminus"
+  ],
+  "slides": [
+   {
+    "type": "cover",
+    "kick": "Four routes into BTX",
+    "title": "Pick your<br>line.",
+    "lede": "Four routes into BTX. Find yours, then ride it <b>one stop at a time</b>.",
+    "chips": [
+     "4 lines",
+     "5 stops",
+     "swipe →"
+    ]
+   },
+   {
+    "type": "cards",
+    "kick": "The network map",
+    "h": "Four lines, one network.",
+    "cards": [
+     {
+      "line": "S",
+      "t": "Start here",
+      "d": "New to BTX? What it is, where to ask, how to stay safe."
+     },
+     {
+      "line": "M",
+      "t": "Mine BTX",
+      "d": "Mine with a GPU, alone or in a pool."
+     },
+     {
+      "line": "N",
+      "t": "Run a node",
+      "d": "Keep the network reachable, at home or on a server."
+     },
+     {
+      "line": "B",
+      "t": "Build",
+      "d": "Send a change to the open-source node software."
+     }
+    ]
+   },
+   {
+    "type": "stops",
+    "kick": "Line S · Start here",
+    "h": "New? Ride line S.",
+    "stops": [
+     [
+      "What BTX is",
+      "A post-quantum fork of Bitcoin: fixed supply, MatMul proof of work, open source."
+     ],
+     [
+      "How the network is doing",
+      "The live status page: network.btx-monitoring.com"
+     ],
+     [
+      "Ask the community",
+      "Our Telegram group, link in bio."
+     ],
+     [
+      "Keep your seed to yourself",
+      "Nobody from the community will ever ask for it."
+     ]
+    ]
+   },
+   {
+    "type": "cards",
+    "kick": "Lines M · N · B",
+    "h": "Ready for more?",
+    "cards": [
+     {
+      "line": "M",
+      "t": "Mine",
+      "d": "Pick a miner, use <b>your own btx1z address</b>, and prefer a smaller pool: when one pool finds most blocks, the network depends on it."
+     },
+     {
+      "line": "N",
+      "t": "Run a node",
+      "d": "Linux x86_64 with glibc 2.38+, e.g. Ubuntu 24.04. A signed snapshot gets you up to speed fast."
+     },
+     {
+      "line": "B",
+      "t": "Build",
+      "d": "The developer hub shows how to build, test and get a change merged, and lists the open work."
+     }
+    ]
+   },
+   {
+    "type": "end",
+    "kick": "End of the line",
+    "title": "All lines<br>start here.",
+    "lede": "Every route, step by step, on btx-community.com."
+   }
+  ],
+  "caption": "Pick your line 🚇 BTX 101 #12\n\nFour routes into BTX:\n⚪ S · Start here: what BTX is, where to ask, how to keep your coins safe\n🔵 M · Mine BTX: with a GPU, alone or in a pool\n🔷 N · Run a node: keep the network reachable, at home or on a server\n🩷 B · Build: send a change to the open-source node software\n\nEvery route, step by step: btx-community.com\nQuestions? Telegram (link in bio)\n\nNot financial advice. Crypto assets carry high risks.\n\n#BTX #BTX101 #PostQuantum #GPUMining #RunANode #OpenSource #Crypto"
+ },
+ "13-btx1z": {
+  "line": "S",
+  "series": "BTX 101 · #13",
+  "date": "btx-community.com",
+  "stops": [
+   "Start",
+   "The prefix",
+   "On-chain",
+   "Check",
+   "Terminus"
+  ],
+  "slides": [
+   {
+    "type": "cover",
+    "kick": "Line S · Start here",
+    "title": "Why every address starts with <span style='color:#4FB3F6'>btx1z</span>.",
+    "lede": "What the prefix tells you, and how to spot a real BTX address.",
+    "chips": [
+     "Line S",
+     "5 stops",
+     "swipe →"
+    ]
+   },
+   {
+    "type": "text",
+    "kick": "Reading the prefix",
+    "h": "btx · 1 · z",
+    "paras": [
+     "<b>btx</b> names the network. Every BTX address begins with it.",
+     "<b>1</b> separates the name from the data, just like Bitcoin's bc1 addresses.",
+     "<b>z</b> means witness version 2: P2MR, BTX's post-quantum output type, encoded with Bech32m. Bitcoin's Taproot addresses start with bc1p, version 1."
+    ]
+   },
+   {
+    "type": "text",
+    "kick": "What goes on-chain",
+    "h": "Only a 32-byte<br>fingerprint.",
+    "paras": [
+     "A P2MR output stores just a <b>32-byte Merkle root</b>: a fingerprint of the ways the coins can be spent.",
+     "Spending uses post-quantum signatures: <b>ML-DSA-44</b>, with hash-based <b>SLH-DSA</b> as a backup."
+    ],
+    "note": [
+     "The trade-off",
+     "An ML-DSA-44 signature is <b>2,420 bytes</b>. A Bitcoin Schnorr signature is 64 bytes. That is the price of quantum safety."
+    ],
+    "note_color": "#4FB3F6"
+   },
+   {
+    "type": "stops",
+    "kick": "Before you send",
+    "h": "Check the address.",
+    "stops": [
+     [
+      "Starts with btx1z",
+      "Wallets and pool payouts for this BTX use it. Other coins called \"BTX\" use different formats."
+     ],
+     [
+      "Check the middle, too",
+      "Copy-paste malware swaps addresses. Compare several characters, not just the start and end."
+     ],
+     [
+      "Send a small test first",
+      "Then send the rest."
+     ]
+    ]
+   },
+   {
+    "type": "end",
+    "title": "Know your<br>line.",
+    "lede": "Wallet tips and the self-custody guide by Jpp: btx-community.com → Links."
+   }
+  ],
+  "caption": "Why every address starts with btx1z 🚇 BTX 101 #13\n\n🔹 btx = the network, 1 = separator (like Bitcoin's bc1), z = witness version 2: P2MR, BTX's post-quantum output type (Bech32m).\n🔹 A P2MR output stores only a 32-byte Merkle root. Spending uses ML-DSA-44, with hash-based SLH-DSA as a backup.\n🔹 Before you send: check that it starts with btx1z, compare characters in the middle too, and send a small test first.\n\nSelf-custody guide by Jpp: btx-community.com → Links\n\nNot financial advice. Crypto assets carry high risks.\n\n#BTX #BTX101 #PostQuantum #P2MR #CryptoSafety #Crypto"
+ },
+ "14-verify": {
+  "line": "N",
+  "series": "BTX 101 · #14",
+  "date": "btx-community.com",
+  "stops": [
+   "Start",
+   "Why",
+   "Archives",
+   "Check",
+   "Terminus"
+  ],
+  "slides": [
+   {
+    "type": "cover",
+    "kick": "Line N · Run a node",
+    "title": "Check before<br>you <span style='color:#3D63DD'>run</span>.",
+    "lede": "Every BTX release ships with a checksum file. Here is how to use it in one minute.",
+    "chips": [
+     "Line N",
+     "5 stops",
+     "swipe →"
+    ]
+   },
+   {
+    "type": "text",
+    "kick": "Why check",
+    "h": "Make sure you got<br>the right file.",
+    "paras": [
+     "A checksum is a <b>fingerprint of a file</b>. Change one byte and it changes completely.",
+     "If your download's fingerprint matches the official list, the file arrived intact.",
+     "Download only from the official release page: <b>github.com/btxchain/btx/releases</b>"
+    ]
+   },
+   {
+    "type": "cards",
+    "kick": "v0.34.18 downloads",
+    "h": "Pick the right archive.",
+    "cards": [
+     {
+      "t": "Linux CPU",
+      "d": "x86_64 with glibc 2.38 or newer, e.g. Ubuntu 24.04 or Debian 13."
+     },
+     {
+      "t": "Linux CUDA 13",
+      "d": "For nodes with an NVIDIA GPU. The driver is not included."
+     },
+     {
+      "t": "Apple Silicon",
+      "d": "macOS 27 or newer. Not notarized yet, so macOS may warn."
+     }
+    ],
+    "note": [
+     "Heads-up",
+     "No Windows build yet. v0.34.18 was <b>re-released on 15 Dec</b>: checksums from before that no longer match."
+    ],
+    "note_color": "#E4579A"
+   },
+   {
+    "type": "code",
+    "kick": "Check it",
+    "h": "One command.",
+    "code": "<span class='cm'># Linux, in your download folder</span>\nsha256sum -c SHA256SUMS --ignore-missing\n<span class='cm'># expect: &lt;archive&gt;: OK</span>\n\n<span class='cm'># macOS: compare with the line in SHA256SUMS</span>\nshasum -a 256 &lt;archive&gt;",
+    "note": [
+     "Good to know",
+     "SHA256SUMS is <b>not signed yet</b>. It proves the file is intact, not who made it. So the source matters: use the official GitHub release page only."
+    ],
+    "note_color": "#3D63DD"
+   },
+   {
+    "type": "end",
+    "title": "Verified?<br>Ride on.",
+    "lede": "Install steps and safe node settings: btx-community.com → Run a node."
+   }
+  ],
+  "caption": "Check before you run 🚇 BTX 101 #14\n\n🔹 A checksum is a fingerprint of a file. If yours matches SHA256SUMS from the official release page, the download arrived intact.\n🔹 Linux: sha256sum -c SHA256SUMS --ignore-missing → \"OK\". macOS: shasum -a 256 <archive> and compare.\n🔹 v0.34.18 archives: Linux CPU, Linux CUDA 13, Apple Silicon (macOS 27+, not notarized yet). No Windows build yet.\n🔹 v0.34.18 was re-released on 15 Dec, so older checksums no longer match.\n\nSHA256SUMS is not signed yet: it proves integrity, not origin. Download only from github.com/btxchain/btx/releases.\n\nNot financial advice. Crypto assets carry high risks.\n\n#BTX #BTX101 #RunANode #CryptoSafety #OpenSource #Crypto"
+ },
+ "15-jargon": {
+  "line": "S",
+  "series": "BTX 101 · #15",
+  "date": "btx-community.com",
+  "stops": [
+   "Start",
+   "Chain",
+   "Mining",
+   "Wallet",
+   "Terminus"
+  ],
+  "slides": [
+   {
+    "type": "cover",
+    "kick": "Line S · Christmas Eve",
+    "title": "Mind the<br><span style='color:#E4579A'>jargon</span>.",
+    "lede": "Six words you hear in every BTX chat, explained in one line each.",
+    "chips": [
+     "Line S",
+     "6 terms",
+     "swipe →"
+    ]
+   },
+   {
+    "type": "cards",
+    "kick": "On the chain",
+    "h": "Block & halving.",
+    "cards": [
+     {
+      "t": "Block",
+      "d": "A batch of transactions. BTX adds one about every <b>90 seconds</b> and pays its miner <b>20 BTX</b> today."
+     },
+     {
+      "t": "Halving",
+      "d": "Every <b>525,000 blocks</b> the block reward halves. The next one is expected around mid-2027. Supply ends at 21 million."
+     }
+    ]
+   },
+   {
+    "type": "cards",
+    "kick": "In mining",
+    "h": "Difficulty & pool.",
+    "cards": [
+     {
+      "line": "M",
+      "t": "Difficulty",
+      "d": "How hard it is to find a block. BTX adjusts it <b>after every block</b> to keep blocks near 90 seconds."
+     },
+     {
+      "line": "M",
+      "t": "Pool",
+      "d": "Miners who combine their work and share the rewards. Steadier payouts, but big pools concentrate power. Smaller pools help the network."
+     }
+    ]
+   },
+   {
+    "type": "cards",
+    "kick": "In your wallet",
+    "h": "Seed & HTLC.",
+    "cards": [
+     {
+      "t": "Seed",
+      "d": "The words your wallet is made from. <b>Whoever has them owns your coins.</b> Never share them."
+     },
+     {
+      "line": "B",
+      "t": "HTLC",
+      "d": "Hash time-locked contract: a payment that unlocks with a secret or refunds after a deadline. It is the basis of SwapNet, still in testing."
+     }
+    ]
+   },
+   {
+    "type": "end",
+    "kick": "End of the line",
+    "title": "Merry Christmas,<br>fellow riders.",
+    "lede": "Enjoy the holidays. More explained on btx-community.com."
+   }
+  ],
+  "caption": "Mind the jargon 🚇🎄 BTX 101 #15\n\n🔹 Block: a batch of transactions, about every 90 s, 20 BTX to the miner today.\n🔹 Halving: every 525,000 blocks the reward halves. Next one expected around mid-2027. Supply ends at 21 million.\n🔹 Difficulty: how hard it is to find a block. BTX adjusts it after every block.\n🔹 Pool: miners sharing work and rewards. Smaller pools help the network.\n🔹 Seed: the words your wallet is made from. Whoever has them owns your coins.\n🔹 HTLC: a payment that unlocks with a secret or refunds after a deadline. The basis of SwapNet, still in testing.\n\nMerry Christmas to everyone riding along! 🎄\n\nNot financial advice. Crypto assets carry high risks.\n\n#BTX #BTX101 #CryptoGlossary #GPUMining #MerryChristmas #Crypto"
+ },
+ "16-snapshots": {
+  "line": "N",
+  "series": "BTX 101 · #16",
+  "date": "btx-community.com",
+  "stops": [
+   "Start",
+   "What",
+   "Checks",
+   "Verify",
+   "Terminus"
+  ],
+  "slides": [
+   {
+    "type": "cover",
+    "kick": "Line N · Run a node",
+    "title": "Catch up in<br><span style='color:#4FB3F6'>minutes</span>.",
+    "lede": "Signed snapshots let a new node skip the long sync. What's inside, and how to check one.",
+    "chips": [
+     "Line N",
+     "5 stops",
+     "swipe →"
+    ]
+   },
+   {
+    "type": "text",
+    "kick": "What a snapshot is",
+    "h": "A packed, checked<br>copy of the chain.",
+    "paras": [
+     "A ready-made BTX data folder at a recent block, about <b>920 MB</b> as a .tar.gz.",
+     "A new one <b>every day</b>, built on a community node.",
+     "It is pruned and meant for normal nodes and mirrors. Signers should replay the history themselves."
+    ]
+   },
+   {
+    "type": "stops",
+    "kick": "Before it goes out",
+    "h": "Checked twice.",
+    "stops": [
+     [
+      "Tested offline",
+      "The exact file is extracted into an offline node before publishing."
+     ],
+     [
+      "Checked by a second node",
+      "An independent archive node downloads it, compares it with its own chain and signs it."
+     ],
+     [
+      "Published with fingerprints",
+      "File hash, UTXO set hash and total coins are listed for every snapshot."
+     ]
+    ]
+   },
+   {
+    "type": "code",
+    "kick": "Check it yourself",
+    "h": "Signature, then file.",
+    "code": "ssh-keygen -Y verify -f allowed_signers \\\n  -I btx-snapshot-signer -n btx-snapshot \\\n  -s line.txt.sig &lt; line.txt\n\nsha256sum btx-datadir-&lt;height&gt;.tar.gz\n<span class='cm'># must equal sha256= in line.txt</span>",
+    "note": [
+     "Where",
+     "<b>github.com/dr-chambre/btx-snapshots</b> → Releases. Each release has the signing key and all steps."
+    ],
+    "note_color": "#4FB3F6"
+   },
+   {
+    "type": "end",
+    "title": "Faster<br>on board.",
+    "lede": "Node setup and snapshots: btx-community.com → Run a node."
+   }
+  ],
+  "caption": "Catch up in minutes 🚇 BTX 101 #16\n\n🔹 A snapshot is a ready-made BTX data folder at a recent block (about 920 MB), published every day.\n🔹 Checked twice: tested in an offline node, then an independent archive node compares it with its own chain and signs it.\n🔹 Verify the signature with ssh-keygen -Y verify, then check the file's SHA-256.\n🔹 Pruned, for normal nodes and mirrors. Signers should replay the history themselves.\n\nSnapshots: github.com/dr-chambre/btx-snapshots → Releases\nNode guide: btx-community.com\n\nNot financial advice. Crypto assets carry high risks.\n\n#BTX #BTX101 #RunANode #OpenSource #Crypto"
+ },
+ "17-dandelion": {
+  "line": "N",
+  "series": "BTX 101 · #17",
+  "date": "btx-community.com",
+  "stops": [
+   "Start",
+   "Stem & fluff",
+   "Numbers",
+   "Why",
+   "Terminus"
+  ],
+  "slides": [
+   {
+    "type": "cover",
+    "kick": "Line N · Run a node",
+    "title": "Why transactions<br><span style='color:#E4579A'>whisper</span> first.",
+    "lede": "BTX uses Dandelion++ to make it harder to trace a payment back to your node.",
+    "chips": [
+     "Line N",
+     "5 stops",
+     "swipe →"
+    ]
+   },
+   {
+    "type": "stops",
+    "kick": "How it works",
+    "h": "Stem, then fluff.",
+    "stops": [
+     [
+      "Stem",
+      "Your node passes the transaction to one peer, which passes it on to one more. Like a whisper down a line."
+     ],
+     [
+      "Fluff",
+      "At some point a node stops whispering and broadcasts it to the whole network."
+     ],
+     [
+      "Safety net",
+      "Nodes on the stem start a timer. If the transaction hasn't gone public when it runs out, they broadcast it themselves."
+     ]
+    ]
+   },
+   {
+    "type": "cards",
+    "kick": "In the BTX code",
+    "h": "The numbers.",
+    "cards": [
+     {
+      "t": "90 %",
+      "small": "stem probability",
+      "d": "The chance that a node keeps whispering instead of broadcasting."
+     },
+     {
+      "t": "39 s",
+      "small": "average timer",
+      "d": "The safety-net timer, somewhere between 5 and 180 seconds."
+     },
+     {
+      "t": "Seconds to minutes",
+      "d": "Until a new transaction shows up everywhere. That short delay is normal."
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "kick": "Why it matters",
+    "h": "Privacy at the<br>network level.",
+    "paras": [
+     "Without it, the first node to announce a transaction is often the sender.",
+     "With a stem, the public broadcast starts <b>somewhere else</b> in the network.",
+     "So if your payment takes a moment to appear in an explorer: that is Dandelion++ at work, not a stuck payment."
+    ]
+   },
+   {
+    "type": "end",
+    "title": "Quietly on<br>its way.",
+    "lede": "Questions? Ask the community on Telegram (link in bio)."
+   }
+  ],
+  "caption": "Why transactions whisper first 🚇 BTX 101 #17\n\nBTX uses Dandelion++:\n🔹 Stem: your transaction is first passed from one node to the next, like a whisper.\n🔹 Fluff: then a node broadcasts it to the whole network.\n🔹 Safety net: nodes on the stem start a timer (39 s on average, 5–180 s) and broadcast it themselves if it hasn't gone public.\n\nWhy? Without it, the first node to announce a transaction is often the sender. If your payment takes a moment to show up in an explorer, that's Dandelion++ at work.\n\nQuestions? Telegram (link in bio) · btx-community.com\n\nNot financial advice. Crypto assets carry high risks.\n\n#BTX #BTX101 #Privacy #Dandelion #RunANode #Crypto"
+ }
+}
